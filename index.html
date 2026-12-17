@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>YouTube Video</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        min-height: 100vh;
+        margin: 0;
+        display: grid;
+        place-items: center;
+        background: #111;
+      }
+
+      main {
+        width: min(1200px, calc(100% - 32px));
+      }
+
+      h1 {
+        margin: 0 0 16px;
+        font-size: clamp(1.25rem, 3vw, 2rem);
+        text-align: center;
+      }
+
+      .videos {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 24px;
+      }
+
+      .video {
+        position: relative;
+        width: 100%;
+        padding-top: 56.25%;
+        overflow: hidden;
+        border-radius: 12px;
+        background: #000;
+        box-shadow: 0 12px 40px rgb(0 0 0 / 45%);
+      }
+
+      .video iframe {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        border: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>YouTube Videosu</h1>
+      <div class="videos">
+        <div class="video">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/Oa6DAlvUFKs"
+            title="YouTube video Oa6DAlvUFKs"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <div class="video">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/0c-tESFuoi8"
+            title="YouTube video 0c-tESFuoi8"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
